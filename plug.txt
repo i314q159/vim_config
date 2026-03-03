@@ -1,0 +1,6 @@
+pack/foor/start/
+
+"https://github.com/nda-cunh/vim9-autopairs"
+
+
+colors/
